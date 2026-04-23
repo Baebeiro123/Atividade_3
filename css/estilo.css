@@ -1,0 +1,89 @@
+ /*Sintaxe do CSS*/
+/*  elemento {propriedade:valor}*/
+/* RESET CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+ {background-image:url(../imagens/images.jpg);
+    background-repeat:no-repeat;
+    background-position:right;
+    background-size:initial;
+    background-attachment:fixed;
+}
+h1{color: rgb(111, 108, 97);}
+
+h2{background-color: rgba(223, 138, 105, 0.767);}
+/*Criar regras para alterar a cor de fundo
+dos blocos header, main e footer */
+
+p{border-style:ridge;
+    width: 500px;;
+
+}
+
+header{
+    /*background-color: darkseagreen;*/
+    /*WIDTH - ALTERA A LARGURA DO ELEMENTO*/
+    width: 100%;
+   
+} 
+main {
+    background-color: rgb(148, 245, 248);
+    width: 80%;
+    margin-top:10px;
+}
+footer{
+    /*background-color: rgb(237, 237, 253);*/
+    width: 100%;
+}
+h1{display: inline;}
+img {}
+
+li {display: inline;}
+nav {
+    background-color: rgba(157, 226, 163, 0.904);
+    /*TEXT-ALIGN - Alinhamento do texto*/
+    text-align:center;
+    margin-top:20px;
+    height:40px;
+}
+
+nav ol{padding-top:10px;
+}
+
+nav ol li{border-style:ridge;
+    padding:5px;
+    margin-left: 2px;
+    background-color:rgb(251, 255, 0);
+}
+
+nav ol li:hover{background-color: rgba(255, 0, 212, 0.267);
+    font-size: 20px;
+    border-style: none;
+    border-bottom-style: solid;
+    border-bottom-color: bisque;
+    border-radius: 30px;
+}
+
+#topo {
+    width:90%;
+    background-color: rgb(237, 237, 253);
+    text-align: center;
+    margin: 0 auto; /*centraliza os elemento na horizontal*/
+    margin-top:20px;
+    border-radius: 20px;
+}
+header{
+    height: 250px;
+}
+img {
+    border-radius: 50%;
+}
+#prato_dia table {
+    background-image:url(../imagens/download.jfif);
+    background-position:center;
+}
